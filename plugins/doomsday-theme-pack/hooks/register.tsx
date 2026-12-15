@@ -125,7 +125,7 @@ const DESC: Record<string, string> = {
   'doom-battlement': 'Over a burning city', 'doom-storm': 'Striding through the rain', 'doom-witches': 'The Latverian coven',
   'captain-america': 'Shield, hammer, rust dusk', thor: 'Stormbreaker and lightning', 'black-panther': 'Violet claws and energy',
   loki: 'Horned gold, green magic', thunderbolts: 'Charcoal and gold', 'fantastic-four': 'Ember orange', mutants: 'Plum and magenta',
-  'scarlet-witch': 'Crown and crimson', 'spider-man': 'Rooftop, spider-sense', 'wolverine-deadpool': 'Amber dust storm',
+  'scarlet-witch': 'Crown and crimson', 'spider-man': 'Rooftop, spider-sense', 'wolverine-deadpool': 'Claws and katana, embers rising',
   everyone: 'The big battle', hulk: 'The giant silhouette', cyclops: 'Ruby pillar, breathing',
   'sw-battle': 'Doom at the center', 'sw-doom': 'Hooded, in green light', 'sw-witches': 'The Latverian coven', 'sw-cap': 'Steve and Sam', 'sw-thor': 'Stormbreaker in the storm', 'sw-loki': 'Horned crown, green glow', 'sw-mutants': 'Cyclops in front', 'sw-cyclops': 'Ruby pillar, full detail', 'sw-wanda': 'Crown and chaos magic', 'sw-hulk': 'The giant silhouette', 'sw-spidey': 'Rooftop crouch', 'sw-wd': 'Claws and katanas', 'sw-ff': 'First family', 'sw-thunderbolts': 'Yelena and her team', 'ink-doom': 'Brush and shadow', 'ink-hulk': 'Brush and shadow', 'ink-spidey': 'Brush and shadow', 'ink-wanda': 'Brush and shadow', 'noir-doom': 'Iron mask in shadow', 'noir-panther': 'Violet in shadow', 'pencil-panther': 'Colored pencil on black', 'pencil-ff': 'Colored pencil on black',
 }

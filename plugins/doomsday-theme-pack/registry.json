@@ -154,6 +154,37 @@
     "alt": "A man in a dark suit with yellow harness straps, seen as a near-black silhouette, throws his head back as a solid pillar of ruby light erupts from his visor straight up out of the frame, lit from behind by a glowing blood-red cloud over a ruined skyline",
     "celebrateMs": 5000
   },
+  "wolverine-deadpool": {
+    "label": "Wolverine + Deadpool",
+    "colors": {
+      "label": "Wolverine + Deadpool",
+      "only": "dark",
+      "roles": {
+        "accent": "#f2b23a",
+        "danger": "#ff5a5f",
+        "success": "#3ddc97",
+        "warning": "#f2b84b",
+        "pro": "#9aa8ff"
+      },
+      "dark": {
+        "gray": {
+          "anchors": {
+            "surface-0": "#120d06",
+            "surface-1": "#1a1309",
+            "surface-2": "#261c0e",
+            "surface-3": "#261c0e",
+            "text-primary": "#fbf3e6",
+            "text-secondary": "#e6d6bd",
+            "text-muted": "#c2ab88"
+          }
+        }
+      }
+    },
+    "scene": "wolverine-deadpool-3439e39a",
+    "tint": "#120d06",
+    "alt": "Two masked heroes, one in yellow and blue with three steel claws, one in red with a katana, walk out of a burning golden haze",
+    "celebrateMs": 5000
+  },
   "sw-battle": {
     "label": "The Battle",
     "colors": {
